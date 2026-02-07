@@ -1,0 +1,6 @@
+numpy==1.23.5
+opencv-python==4.7.0.72
+mediapipe==0.10.9
+pyautogui
+pycaw==20220416
+comtypes
